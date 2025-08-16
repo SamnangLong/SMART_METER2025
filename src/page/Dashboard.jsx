@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
 import Header from "../components/Header";
-import Main from "../components/Main";
+import Main from "../components/Body";
 import Footer from "../components/Footer";
 import { MOCK_DB, FLOORS } from "../mock/Data";
 
